@@ -16,10 +16,10 @@ After setup, the first and most important entry into the sitemap is the sitemap 
 Wiring up MVCSiteMapProvider into the application and DI
 
 To get MVCSiteMapProvider working, we need to wire up a few things in the Global.asax Application_Start funtion.
-	1. Setup DI
-	2. Wire up "Code as Configuration" DI container extension.
-	3. Configure the sitemap SiteMapLoader (ISiteMapLoader).
-	4. Setup a sitemap validator (optional) 
+1. Setup DI
+2. Wire up "Code as Configuration" DI container extension.
+3. Configure the sitemap SiteMapLoader (ISiteMapLoader).
+4. Setup a sitemap validator (optional) 
 
 
 var container = new UnityContainer();
